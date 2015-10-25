@@ -1,7 +1,7 @@
 
 == MSSQL Example DDL Wiki ==
 === Introduction ===
-This [DDL|https://en.wikipedia.org/wiki/Data_definition_language] project is a general purpose DDL with the intent of testing deployment of ddl's, an optimal directory structure for maintaining MSSQL ddl's for deployment purposes.  This project will not house the actual deployment mechanisms, but instead can be pulled upon for any different type of deployment.
+This [[DDL|https://en.wikipedia.org/wiki/Data_definition_language]] project is a general purpose DDL with the intent of testing deployment of ddl's, an optimal directory structure for maintaining MSSQL ddl's for deployment purposes.  This project will not house the actual deployment mechanisms, but instead can be pulled upon for any different type of deployment.
 
 === Currently In Development ===
 The schema / ddl is currently in a development phase.  There will be at least three types of formated DDL's for the same Schema, specifically:
