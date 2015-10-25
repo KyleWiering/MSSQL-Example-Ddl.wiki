@@ -1,0 +1,15 @@
+
+== MSSQL Example DDL Wiki ==
+=== Introduction ===
+This [DDL|https://en.wikipedia.org/wiki/Data_definition_language] project is a general purpose DDL with the intent of testing deployment of ddl's, an optimal directory structure for maintaining MSSQL ddl's for deployment purposes.  This project will not house the actual deployment mechanisms, but instead can be pulled upon for any different type of deployment.
+
+=== Currently In Development ===
+The schema / ddl is currently in a development phase.  There will be at least three types of formated DDL's for the same Schema, specifically:
+* Single SQL file (as exported from MSSQL)
+* Multi SQL File (as exported from MSSQL)
+* Structured Multi file (as built for this project).
+
+For the sake of comparison, a 'finalized' database backup file will be available for comparison purposes.  I.e. if you deploy correctly, you can perform a sql comparison against the restored .bak database. 
+
+=== Timeline ===
+Given the current developer is a working dad, expect weekend pushes until what time it is finished, or someone else joins the project.  
